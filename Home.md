@@ -142,7 +142,7 @@ Each item under “Subparts” will be a module
 Take the template and replace “[Node1]” with your first module (two instances: under “Subparts” and “ParamOverrides > “Name”) and “[Chemical1]” with your chosen chemical. Then insert our values into the corresponding lines. Repeat for each module.
 
 Using values from our example, our code under “Subparts” will look like this:
-```
+```ruby
                     "Subparts": {
                         "Node 1": {
                             "Source_Path": "SharedData/SCAssets/AssemblyParts/Cooling_System.json",
@@ -231,7 +231,7 @@ Using values from our example, our code under “Edges” will look like this:
 ```
 
 Our Final Sim Config will look like this:  
-```
+```ruby
 {
     "DataManager": {
         "SimEntity": {
