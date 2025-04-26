@@ -1,7 +1,7 @@
 Here is a tutorial for creating a sim config of gas flow between modules of the ISS! We will specifically be implementing 1D Isentropic Fluid Flow between two modules.
 
 ### **1D Isentropic Fluid Flow**
-In fluid dynamics, an isentropic flow is a fluid flow that is both adiabatic and reversible. That is, no heat is added to the flow, and no energy transformations occur due to friction or dissipative effects. For further reading on Isentropic Fluid Flow, check out [this thingy by liam](https://github.com/SimDynamX/SpaceTeamsPro/blob/main/readmeFiles/IEEE_2024_Aerospace___Asynchronous_Multiphysics.pdf)
+In fluid dynamics, an isentropic flow is a fluid flow that is both adiabatic and reversible. That is, no heat is added to the flow, and no energy transformations occur due to friction or dissipative effects. For further reading on Isentropic Fluid Flow, check out [this document](https://github.com/SimDynamX/SpaceTeamsPro/blob/main/readmeFiles/IEEE_2024_Aerospace___Asynchronous_Multiphysics.pdf)
 
 Start with this template:
 
