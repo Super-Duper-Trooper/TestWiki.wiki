@@ -133,6 +133,7 @@ Start with this template:
 * Flow Rate: 1000 kg/s
 
 Plug these values into a [ideal gas law calculator](https://www.omnicalculator.com/physics/ideal-gas-law) to find the fluid mass. Make sure to double check that the units match and different pressures for each module. If the pressure is the same between both modules, then there will be no airflow between the modules. Example of the calculator input is below:  
+  
 ![](https://github.com/Super-Duper-Trooper/TestWiki/blob/main/Node1-Calc.png) ![](https://github.com/Super-Duper-Trooper/TestWiki/blob/main/US_LAB-Calc.png)  
 
 ### Enter these values into the sim config.  
@@ -204,8 +205,8 @@ Using values from our example, our code under “Subparts” will look like this
                     },
 ```
 ### Set up the Edges.  
-We need to set up an edge for each chemical between each node.  
-To set it up, we will need: A name for the edge, names of the edge’s nodes, and the area of the edge. For our example, we only need one edge to handle air between Node 1 and US_LAB. Code for the edges are contained right below the Modules, or “DataManager” > “entities” > “#Assembly” > “Edges”
+We need to set up an edge for each chemical between each node. In this example, only one edge is required.  
+To set it up, we will need: a name for the edge, names of the edge’s nodes, and the area of the edge. For our example, we only need one edge to handle air between Node 1 and US_LAB. Code for the edges are contained right below the Modules, or “DataManager” > “entities” > “#Assembly” > “Edges”.
 
 In the template, replace “[Node1-Node2]” with a name for the edge, “[Node1]” and “[Node2]” with the names of the modules, and the area of the edge. 
 
@@ -229,7 +230,7 @@ Using values from our example, our code under “Edges” will look like this:
                     }
 ```
 
-Our final sim config will look like this:  
+Our Final Sim Config will look like this:  
 ```
 {
     "DataManager": {
