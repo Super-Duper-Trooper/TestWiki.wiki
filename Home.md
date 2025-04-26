@@ -229,7 +229,7 @@ Using values from our example, our code under “Edges” will look like this:
                     }
 ```
 
-Our sim config will look like this:  
+Our final sim config will look like this:  
 ```
 {
     "DataManager": {
@@ -327,4 +327,3 @@ Our sim config will look like this:
     }
 }
 ```
-That’s all!
