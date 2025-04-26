@@ -47,7 +47,7 @@ Start with this template:
                                         "Molar_Mass_g_mol": ,
                                         "Fluid_Mass_kg": ,
                                         "Density_kg_m3": ,
-                                        "Pump_Speed_kg_s":0,
+                                        "Pump_Speed_kg_s": 0,
                                         "Max_Volume_m3": ,
                                         "Max_Mass_Flow_Rate_kg_s": ,
                                         "Temperature_K":    
@@ -76,7 +76,7 @@ Start with this template:
                                         "Molar_Mass_g_mol": ,
                                         "Fluid_Mass_kg": ,
                                         "Density_kg_m3": ,
-                                        "Pump_Speed_kg_s":0,
+                                        "Pump_Speed_kg_s": 0,
                                         "Max_Volume_m3": ,
                                         "Max_Mass_Flow_Rate_kg_s": ,
                                         "Temperature_K":    
@@ -94,7 +94,7 @@ Start with this template:
                             "From_Chemical": "[CO2]",
                             "To_Chemical": "[CO2]",
                             "Gas_Flow_Area_m2": ,
-                            "Watt_Per_DeltaKelvin":5 
+                            "Watt_Per_DeltaKelvin": 5 
                         },
                     }
                 },
@@ -102,3 +102,34 @@ Start with this template:
     }
 }
 ```
+
+![](https://www.nasa.gov/wp-content/uploads/2023/05/iss-blowout-updated-view-2023-300.png)
+
+First we will find and determine values:
+* Choose: 2 ISS modules to simulate
+* Find volume of the modules
+* Choose chemical(s) to simulate inside the modules, here we’ll just use “air”
+* Research Heat Capacity, molar mass, Density
+* For each module, choose temperature(300K), flow rate(1000), (pump speed might need to be 0 by default)
+* Use ideal gas law calculator to plug in values and find the fluid mass
+
+Example Values:
+* **ISS Module 1**: Node 1
+* Volume: 89.7242027 m^3
+* Chemicals: Air
+* Heat Capacity: 1005 J/KgK
+* Molar Mass: 28.96 g/mol
+* Density: 1.293 kg/m^3
+* Temperature: 300 K
+* Flow Rate: 1000 kg/s  
+
+* **ISS Module 2**: U.S. Lab
+* Volume: 104.77 m^3
+* Chemicals: Air
+* Heat Capacity: 1005 J/KgK
+* Molar Mass: 28.96 g/mol
+* Density: 1.293 kg/m^3
+* Temperature: 300 K
+* Flow Rate: 1000 kg/s
+
+Plug these values into a [ideal gas law calculator](https://www.omnicalculator.com/physics/ideal-gas-law) to find the fluid mass. Make sure to double check that the units match and different pressures for each module. If the pressure is the same between both modules, then there will be no airflow between the modules.
