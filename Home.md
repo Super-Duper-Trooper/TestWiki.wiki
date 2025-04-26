@@ -121,7 +121,7 @@ Example Values:
 * Molar Mass: 28.96 g/mol
 * Density: 1.293 kg/m^3
 * Temperature: 300 K
-* Flow Rate: 1000 kg/s  
+* Flow Rate: 1000 kg/s 
 
 * **ISS Module 2**: U.S. Lab
 * Volume: 104.77 m^3
@@ -133,3 +133,4 @@ Example Values:
 * Flow Rate: 1000 kg/s
 
 Plug these values into a [ideal gas law calculator](https://www.omnicalculator.com/physics/ideal-gas-law) to find the fluid mass. Make sure to double check that the units match and different pressures for each module. If the pressure is the same between both modules, then there will be no airflow between the modules.
+
